@@ -1,14 +1,25 @@
-> Why do I have a folder named ".expo" in my project?
+# TP4 - CampusTasks+
 
-The ".expo" folder is created when an Expo project is started using "expo start" command.
+## Description
+Ce projet est une application simple de gestion des tâches réalisée avec React Native et Expo.
 
-> What do the files contain?
+## Fonctionnalités
+- Ajouter une tâche.
+- Terminer une tâche.
+- Supprimer une tâche.
+- Afficher les tâches restantes.
 
-- "devices.json": contains information about devices that have recently opened this project. This is used to populate the "Development sessions" list in your development builds.
-- "settings.json": contains the server configuration that is used to serve the application manifest.
-- "dev/logs/": contains structured JSONL event logs from CLI commands (e.g. start.log, export.log). These are truncated on each run.
+## Technologies
+- React Native
+- Expo
+- TypeScript
 
-> Should I commit the ".expo" folder?
+## Lancement
+```bash
+npm install
+npx expo start
+```
 
-No, you should not share the ".expo" folder. It does not contain any information that is relevant for other developers working on the project, it is specific to your machine.
-Upon project creation, the ".expo" folder is already added to your ".gitignore" file.
+## Réalisé par
+Fatima Ezzehra Eljabbani  
+IAIL - S5
